@@ -98,15 +98,6 @@
     }
   }
 
-  @keyframes marquee {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(-50%);
-    }
-  }
-
   .animate-fade-in {
     animation: fade-in 0.9s ease-out both;
   }
@@ -125,16 +116,21 @@
 }
 .animation-marquee {
   width: max-content;
-  animation-name: marquee;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
-  animation-duration: 20s;
+  animation: marquee 25s linear infinite;
   will-change: transform;
 }
 
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
 @media (max-width: 640px) {
   .animation-marquee {
-    animation-duration: 5s;
+    animation-duration: 4s;
   }
 }
 

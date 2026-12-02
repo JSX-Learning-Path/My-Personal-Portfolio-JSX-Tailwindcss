@@ -121,18 +121,17 @@ function Hero() {
           </p>
           <div className="relative overflow-hidden">
             <div className="flex w-max animation-marquee">
-              {[...skills, ...skills, ...skills, ...skills].map((skill, index) => {
-                const Icon = skill.icon;
+              {[...skills, ...skills, ...skills, ...skills].map(
+                (skill, index) => {
+                  const Icon = skill.icon;
 
-                return (
-                  <div key={index} className="flex-shrink-0 px-8 py-4">
-                    <Icon
-                      className="grayscale hover:grayscale-0 transition-all duration-300"
-                      size={32}
-                    />
-                  </div>
-                );
-              })}
+                  return (
+                    <div key={index} className="flex-shrink-0 px-8 py-4">
+                      <Icon size={32} />
+                    </div>
+                  );
+                },
+              )}
             </div>
           </div>
         </div>
