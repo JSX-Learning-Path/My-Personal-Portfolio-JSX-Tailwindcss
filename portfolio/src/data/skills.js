@@ -4,6 +4,7 @@ import {
   SiReact,
   SiTailwindcss,
   SiGit,
+  SiMUI,
 } from "react-icons/si";
 const skills = [
   { name: "JavaScript", icon: SiJavascript },
@@ -11,6 +12,7 @@ const skills = [
   { name: "React", icon: SiReact },
   { name: "Tailwind CSS", icon: SiTailwindcss },
   { name: "Git", icon: SiGit },
+  { name: "MUI", icon: SiMUI },
 ];
 
 export default skills;
