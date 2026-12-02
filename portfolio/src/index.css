@@ -119,6 +119,9 @@
   animation: marquee 25s linear infinite;
   will-change: transform;
 }
+.animation-marquee:hover {
+  animation-play-state: paused;
+}
 
 @keyframes marquee {
   from {
